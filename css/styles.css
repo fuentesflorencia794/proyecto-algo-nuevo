@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+.indexHeader {
+    background-image: url(../Imagenes/indexHeaderBackground.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+
+}
+
+.oscurecer-fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 0.2);
+}
+.oscurecer-fondoDos {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 0.65);
+}
+
+.secciones-titulo {
+    text-underline-offset: 0.5rem;
+}
+
+.indexHeader h2,
+.indexHeader h3,
+.indexHeader p,
+h1 {
+    color: rgb(255, 255, 255)
+}
+
+.indexHeader-Nav {
+    position: fixed;
+    background-color: rgb(219, 188, 193);
+    width: 100%;
+}
+
+.indexHeader-Nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.indexHeader-Nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    padding: 1rem;
+
+}
+
+
+.IndexHeader-ContenerdorInferior {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 80vh;
+    gap: 1rem;
+    margin: 1rem;
+
+
+    flex-wrap: wrap;
+}
+
+.indexHeader-Boton {
+    width: 20%;
+    background-color: rgb(219, 188, 193);
+    width: 40%;
+}
+
+.background-Info {
+    background-image: url(../Imagenes/backgroundInfo.avif);
+    height: 10rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.text-black {
+    display: flex;
+    align-items: center;
+}
+
+.infoSpan {
+    border-top: 3px solid rgba(131, 77, 111, 0.656);
+}
+
+/*Info Extra*/
+
+.cardInfoExtra {
+    width: 20rem;
+    height: 15rem;
+
+    background-image: url(../Imagenes/nuevaColeccion.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.cardInfoFavoritos {
+    width: 20rem;
+    height: 15rem;
+
+    background-image: url(../Imagenes/losMasVendidos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+/*Carrousel*/
+
+.imgCarrousel {
+    height: 30rem;
+    object-fit: cover;
+    margin: 1rem;
+}
+
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+    background-color: rgba(255, 192, 203, 0.414);
+}
+
+/*Computadora*/
+@media (min-width:800px) {
+    .indexHeader-Nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .IndexHeader-ContenerdorInferior {
+        width: 30rem;
+        padding: 0.4rem;
+        font-size: 2rem;
+        margin-left: 7rem;
+        width: 80%;
+    }
+
+    .indexHeader-Boton {
+        padding: 0.5rem;
+        font-size: 1.2rem;
+    }
+}
